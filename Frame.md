@@ -1,8 +1,8 @@
 # Functions:
-main();
-start();
-drawMoves();
-draw();
+* main();
+* start();
+* drawMoves();
+* draw();
 
 ## main();
 syntax: main(String [] args);
