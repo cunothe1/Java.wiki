@@ -3,6 +3,12 @@
 * randomRange(minimum,maximum);
 * growPreset(type,i,j,k,l);
 * growSea(i,j,k,l);
+* getUnitAt(x,y);
+* setUnitAt(x,y,ID);
+* unitAdd(type,team);
+* unitKill(ID);
+* unitPlace(ID,x,y);
+
 
 ### worldGeneration();
 _syntax: worldGeneration(int,int,int,int,int,int);_
