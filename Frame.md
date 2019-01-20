@@ -1,8 +1,8 @@
 # Functions:
-* main();
-* start();
-* drawMoves();
-* draw();
+* main(String[]);
+* start(Stage);
+* drawMoves(Characters);
+* draw(GraphicsContext, World);
 
 ## main();
 syntax: main(String [] args);
