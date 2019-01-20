@@ -28,5 +28,35 @@ Een benodigdheidsfunctie voor de wereldgenerator, waarbij i&j de x&y zijn van he
 ### growSea(i,j,k,l);
 _syntax: growSea(i,j,k,l);_
 
-Een benodigdheidsfunctie voor de wereldgenerator, i&j zijn de x&y van het spawnblock en k&l is de x&y van eente ontwijken tile.
+Een benodigdheidsfunctie voor de wereldgenerator, i&j zijn de x&y van het spawnblock en k&l is de x&y van een te ontwijken blok.
+
+### getUnitAt(x,y);
+_syntax: getUnitAt(int, int);_
+
+Vertelt welke unit zich bevind op de coordinaten.
+
+### setUnitAt(x,y,ID);
+_syntax: setUnitAt(int,int,int);_
+
+Zet een unit met het unit ID op de x en y coordinaten voor in de database
+
+### unitAdd(type,team);
+_syntax: unitAdd(String,int);_
+
+Maakt een nieuwe unit van het aangegeven type, en stelt alle standaard parameters in.
+
+### unitKill(ID);
+_syntax: unitKill(int);_
+
+Dit verwijdert een unit uit het spel door hem uit de kaart te zetten en van team te verwisselen.
+
+### unitPlace(ID,x,y);
+_syntax: unitPlace(int,int,int);_
+
+Plaatst een unit met het ID op de aangegeven locatie.
+
+
+
+
+
 
